@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body background="blue">
+     <div class="clock">
+    <script>
+          setInterval(()=>{
+            let d=new Date()
+            let hr=d.getHours()
+            let min=d.ggetMinutes()
+            let sec=d.getSeconds()
+
+            hr_rot=30*hr+min/2
+            min_rot=60*min
+            sec_rot=6*sec
+
+            hour.style.transform='rotate(${hour_rot}deg)'
+            minutes.style.transform='rotate(${min_rot}deg)'
+            second.style.transform='rotate(${second_rot}deg)'
+        } ,1000)
+    </script></div>
+</body>
+</html>
